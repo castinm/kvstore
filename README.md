@@ -1,5 +1,5 @@
 ## Simple key-value store
-On seperate terminal
+On seperate terminals
 - `cargo run -p server` to start the server
 - `cargo run -p client` to start the client
 
@@ -15,5 +15,5 @@ The client will give you a prompt to send commands to the server
 * `expire key ttl` - will set the ttl for the provided key
 * `ping` - will simply return 'PONG'
 
-- The commands can be either in lower or upper case, the rest can be in any case and its case sensitive past the command
-- **DO NOT** use this anywhere serious, it is a toy project.
+~ The commands can be in lower or upper case, the rest can be in any case and its case sensitive past the command
+~ **DO NOT** use this anywhere serious, it is a toy project.
