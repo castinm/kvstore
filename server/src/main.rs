@@ -149,8 +149,8 @@ impl KVStore {
 
   /// Start the service
   fn start(&mut self) -> Result<(), Error> {
-    let accept = self.accept();
-    accept?.join().map_err(|_| Error::ThreadError)??;
+    let accept = self.accept()?;
+    accept.join().map_err(|_| Error::ThreadError)??;
     Ok(())
   }
 }
