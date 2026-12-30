@@ -5,7 +5,7 @@ On seperate terminals
 
 The client will give you a prompt to send commands to the server
 
-# Commands
+### Commands
 * `set key value` - will add a key to the store with a value
 * `get key` - will return the value of the entry with provided key
 * `del key` - will delete the entry with provided key
